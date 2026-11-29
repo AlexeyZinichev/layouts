@@ -24,8 +24,8 @@ class Store extends React.Component {
     const isCards = this.state.view === 'view_module'
 
     return (
-      <div className={style.store}>
-        <div className={style['store-toolbar']}>
+      <div className={styles.store}>
+        <div className={styles['store-toolbar']}>
           <IconSwitch
             icon={isCards ? 'view_list' : 'view_module'}
             onSwitch={this.onSwitch}
