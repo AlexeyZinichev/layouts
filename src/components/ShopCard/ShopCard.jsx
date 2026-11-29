@@ -1,3 +1,5 @@
+import styles from './ShopCard.module.css'
+
 export default function ShopCard({ name, price, color, img }) {
   return (
     <div className="card">
