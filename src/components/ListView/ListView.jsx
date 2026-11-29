@@ -3,7 +3,7 @@ import styles from './ListView.module.css';
 
 export default function ListView({ items }) {
   return (
-    <div className={style['list-view']}>
+    <div className={styles['list-view']}>
       {items.map((product, index) => (
         <ShopItem key={index} {...product} />
       ))}
