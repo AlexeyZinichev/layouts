@@ -1,0 +1,15 @@
+.icon {
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+  color: #999;
+  transition: color 0.2s;
+}
+
+.icon:hover {
+  color: #333;
+}
+
+.active {
+  color: #e74c3c; /* Цвет активной иконки */
+}
