@@ -1,3 +1,5 @@
+import styles from './ShopItem.module.css'
+
 export default function ShopItem({ name, price, color, img }) {
   return (
     <div className="list-item">
