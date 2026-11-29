@@ -2,7 +2,7 @@ import styles from './ShopCard.module.css'
 
 export default function ShopCard({ name, price, color, img }) {
   return (
-    <div className="card">
+    <div className="styles.card">
       <img src={img} alt={name} />
       <div className="card-body">
         <h3>{name}</h3>
