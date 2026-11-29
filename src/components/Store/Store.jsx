@@ -2,7 +2,7 @@ import React from 'react'
 import IconSwitch from './IconSwitch.jsx'
 import CardsView from './CardsView.jsx'
 import ListView from './ListView.jsx'
-import '../Store.css'
+import styles from './Store.module.css'
 
 class Store extends React.Component {
   constructor(props) {
