@@ -1,1 +1,22 @@
+.store {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
 
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+  gap: 8px; /* Отступ между иконками переключения */
+}
+
+.icon-switch {
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+  color: #333;
+}
+.icon-switch.active {
+  color: #e74c3c; /* Цвет активной иконки */
+}
